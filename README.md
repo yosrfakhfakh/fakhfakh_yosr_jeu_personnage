@@ -5,6 +5,8 @@
 Adventure Run est un jeu interactif développé avec HTML, CSS et JavaScript.
 
 Le joueur doit éviter les obstacles en sautant ou en s'accroupissant pour obtenir le meilleur score possible.
+## Lien du jeu
+[Jouer à Adventure Run](https://yosrfakhfakh.github.io/fakhfakh_yosr_jeu_personnage/)
 
 ## Fonctionnalités
 - Personnage qui saute.
