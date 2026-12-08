@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Adventure Run</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="game-container">
+
+        <header>
+            <h1>Adventure Run</h1>
+            <p>Saute et accroupis-toi pour éviter les obstacles !</p>
+        </header>
+
+        <div class="score-board">
+            <div>
+                <span> SCORE </span>
+                <strong id="score">0</strong>
+            </div>
+
+            <div>
+                <span> RECORD </span>
+                <strong id="bestScore">0</strong>
+            </div>
+        </div>
+
+        <div id="game">
+
+            <div class="cloud cloud-one">☁️</div>
+            <div class="cloud cloud-two">☁️</div>
+
+            <div id="character">🏃‍♀️</div>
+
+            <div id="obstacles"></div>
+
+            <div class="ground"></div>
+
+            <div id="gameMessage" class="game-message">
+                <h2>Prête à jouer ?</h2>
+                <p>Évite les obstacles et réalise le meilleur score !</p>
+                <button id="startBtn">COMMENCER</button>
+            </div>
+
+        </div>
+
+        <div class="controls">
+            <button id="jumpBtn">⬆ SAUTER</button>
+            <button id="crouchBtn">⬇ S'ACCROUPIR</button>
+        </div>
+
+        <p class="instructions">
+            Espace ou ↑ : Sauter | ↓ : S'accroupir
+        </p>
+
+        <p id="message">Bonne chance !</p>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
